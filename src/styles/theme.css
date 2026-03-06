@@ -1,0 +1,21 @@
+:root {
+    /* New Vibrant IT Palette */
+    --brand-primary-rgb: 98, 16, 159;
+    /* #62109F - Royal Purple */
+    --brand-secondary-rgb: 220, 14, 14;
+    /* #DC0E0E - Innovation Red */
+    --brand-accent-rgb: 254, 98, 68;
+    /* #FE6244 - Power Orange */
+    --brand-soft-rgb: 255, 222, 185;
+    /* #FFDEB9 - Soft Cream */
+
+    /* Global Color Token mapping */
+    --brand-blue: #62109F;
+    --brand-cyan: #DC0E0E;
+    --brand-pink: #FE6244;
+    --brand-soft: #FFDEB9;
+
+    /* Semantic mapping for consistency */
+    --brand-navy: #020202;
+    --brand-dark: #0a0a0a;
+}
